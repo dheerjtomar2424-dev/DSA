@@ -274,6 +274,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1512-number-of-good-pairs](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1512-number-of-good-pairs) |
@@ -428,6 +429,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -861,6 +863,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Memoization
@@ -1077,10 +1080,12 @@
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0149-max-points-on-a-line) |
+| [1201-ugly-number-iii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0149-max-points-on-a-line) |
+| [1201-ugly-number-iii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1201-ugly-number-iii) |
 ## Iterator
 |  |
 | ------- |
@@ -1110,6 +1115,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/dheerjtomar2424-dev/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Primality Test
 |  |
@@ -1211,4 +1217,12 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/dheerjtomar2424-dev/DSA/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
