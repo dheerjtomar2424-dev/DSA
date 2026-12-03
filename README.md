@@ -910,6 +910,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0257-binary-tree-paths) |
 | [1202-smallest-string-with-swaps](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/dheerjtomar2424-dev/DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -1020,6 +1021,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/dheerjtomar2424-dev/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -1045,6 +1047,7 @@
 | [0133-clone-graph](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0210-course-schedule-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/dheerjtomar2424-dev/DSA/tree/master/2076-process-restricted-friend-requests) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/dheerjtomar2424-dev/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Brute-Force Search
@@ -1141,10 +1144,12 @@
 | ------- |
 | [0207-course-schedule](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0210-course-schedule-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/dheerjtomar2424-dev/DSA/tree/master/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dheerjtomar2424-dev/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Prefix Sum
 |  |
 | ------- |
